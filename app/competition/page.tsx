@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import PageHead from '@/components/PageHead';
 import Competition from '@/components/Competition';
 import Partners from '@/components/Partners';
 import Gallery from '@/components/Gallery';
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
+      <PageHead kicker="IX MotoStudent International Competition · 2026–27" title="The competition" />
       <Competition />
       <Partners />
       <Gallery />

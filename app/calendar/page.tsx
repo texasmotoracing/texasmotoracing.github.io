@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import PageHead from '@/components/PageHead';
 import Calendar from '@/components/Calendar';
 
 export const metadata: Metadata = {
@@ -7,5 +8,10 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <Calendar />;
+  return (
+    <>
+      <PageHead kicker="Fixed by regulation" title="Regulation calendar" />
+      <Calendar />
+    </>
+  );
 }

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import PageHead from '@/components/PageHead';
 import Join from '@/components/Join';
 
 export const metadata: Metadata = {
@@ -7,5 +8,10 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <Join />;
+  return (
+    <>
+      <PageHead kicker="Join" title="Join the team" />
+      <Join />
+    </>
+  );
 }

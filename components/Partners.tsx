@@ -5,9 +5,9 @@ import { partners, asset } from '@/data/site';
 export default function Partners() {
   if (partners.length === 0) return null;
   return (
-    <div className="partners">
-      <div className="wrap">
-        <p className="eyebrow" style={{ margin: 0 }}>Competing in</p>
+    <div className="section-thin">
+      <div className="shell partners">
+        <p className="eyebrow">Competing in</p>
         <div className="partner-logos">
           {partners.map((p) => (
             <a key={p.src} href={p.href} target="_blank" rel="noopener noreferrer">

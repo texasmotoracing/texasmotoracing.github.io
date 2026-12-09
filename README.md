@@ -22,8 +22,34 @@ Three things to set before you share the site (search `TODO` in `data/site.ts`):
 | `links.application` | your Google member application URL |
 | `links.instagram` | your Instagram profile URL |
 
-The header clock counts down to `nextDeadline.dueISO`. When the Team Plan is submitted, point it at the next
-milestone (they're all listed in `milestones`).
+The hero and the deadlines section count down to `nextDeadline.dueISO`. When a milestone is submitted, point it at
+the next one and move `current: true` to that entry in `milestones` (mark the finished one `done: true`).
+
+The home page follows the layout of longhornbajaracing.com: hero → the bike, taken apart → vehicle dimensions →
+join/sponsor calls → who we are → subteams → leadership → sponsors → deadlines → join/contact. The bike drawing
+(`components/BikeDrawing.tsx`) is drawn from hard points in the master CAD; move the points there when the geometry
+changes, and update `systems` and `dimensions` in `data/site.ts`.
+
+## The bike on the home page (3D, film, drawings)
+
+The home page follows longhornbajaracing.com. Its bike assets all come from the master SolidWorks assembly:
+
+| File | What it is |
+|---|---|
+| `public/models/tmr_bike.glb` | Web 3D model for "The bike, taken apart" (`components/Examine.tsx`, `lib/bikeStage.js`) |
+| `public/film/hero*.mp4`, `hero-poster*.jpg` | 10 s looping hero film rendered from that model |
+| `public/drawings/side.png`, `front.png` | Line drawings for the dimensions section (1000 px per metre) |
+| `public/renders/` | Studio renders and the per-system renders on the subteam panel |
+
+To refresh them after a CAD change: export the master assembly to STL with one file per component (Options →
+Export → STL: binary, mm, "Save all components of an assembly in a single file" off, "Do not translate STL output
+data to positive space" on; unhide the side fairing first), then run
+`python tools/stl2glb.py <stl folder> public/models/tmr_bike.glb`.
+Camera angles, chapter text and callouts are in `examine` in `data/site.ts`; part offsets for the exploded view and
+the paint colours are at the top of `lib/bikeStage.js`. The engine is the organiser's model, heavily simplified so it
+shows as a shape only.
+
+`three` is a dependency now; `npm install` picks it up.
 
 ## Deploy
 
@@ -40,7 +66,7 @@ Import the repo at vercel.com. No configuration needed; it detects Next.js. Leav
 ## Structure
 
 ```
-app/           layout (fonts, metadata) and the single page
+app/           layout (fonts, metadata), the home page and the sub-pages
 components/    one file per section, top to bottom
 data/site.ts   all copy, links, dates and lists
 public/logos/  the crest, number board, speed mark, icon, UT silhouette

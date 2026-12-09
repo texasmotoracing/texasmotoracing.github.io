@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import PageHead from '@/components/PageHead';
 import Sponsor from '@/components/Sponsor';
 import Sponsors from '@/components/Sponsors';
 
@@ -10,8 +11,9 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
+      <PageHead kicker="Sponsorship" title="Become a sponsor" />
       <Sponsor />
-      <Sponsors />
+      <Sponsors cta={false} />
     </>
   );
 }
