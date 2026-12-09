@@ -154,6 +154,7 @@ export const dimensions = {
 
 /** Pages in the header and footer, in order. */
 export const sections = [
+  ['/bike/', 'The bike'],
   ['/competition/', 'Competition'],
   ['/calendar/', 'Calendar'],
   ['/team/', 'Team'],
@@ -162,11 +163,13 @@ export const sections = [
   ['/contact/', 'Contact'],
 ] as const;
 
-/** The three cards at the bottom of the home page. */
-export const paths = [
-  { title: 'Meet the team', blurb: 'Six subteams, the people leading them, and the seats still open.', href: '/team/', cta: 'The team' },
-  { title: 'Sponsor the build', blurb: 'Partnership levels, the budget and the calendar, in a six-page packet.', href: '/sponsor/', cta: 'Sponsorship' },
-  { title: 'Join the founding class', blurb: 'No experience required. Every major welcome — the bike needs more than engineers.', href: '/join/', cta: 'How to join' },
+/** The tiles on the home page: one per page, in order. `wide` tiles span two columns. */
+export const tiles = [
+  { href: '/bike/', title: 'The bike', blurb: 'Strip the 2026–27 bike down system by system in 3D, then read the blueprint and the spec sheet.', image: '/film/hero-poster.jpg', cta: 'Explore the bike', wide: true },
+  { href: '/competition/', title: 'The competition', blurb: 'One engine kit, eighteen months, a jury and a Grand Prix circuit.', image: '/photos/motorland-aragon.jpg', cta: 'How it works' },
+  { href: '/team/', title: 'The team', blurb: 'Six subteams, the officers leading them, and the seats still open.', image: '/renders/sys-chassis.jpg', cta: 'Meet the team' },
+  { href: '/sponsor/', title: 'Sponsor', blurb: 'Put your name on the first Texas bike in MotoStudent.', image: '/renders/sys-bodywork.jpg', cta: 'Sponsorship' },
+  { href: '/join/', title: 'Join', blurb: 'No experience required. Every major welcome.', image: '/renders/sys-powertrain.jpg', cta: 'How to join' },
 ];
 
 /** The machine section's spec sheet, under the drawings. */

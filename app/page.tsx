@@ -1,33 +1,16 @@
 import Hero from '@/components/Hero';
 import Clock from '@/components/Clock';
-import Series from '@/components/Series';
-import Examine from '@/components/Examine';
-import Machine from '@/components/Machine';
-import Showcase from '@/components/Showcase';
-import Stripe from '@/components/Stripe';
-import Team from '@/components/Team';
-import Roster from '@/components/Roster';
+import Tiles from '@/components/Tiles';
 import Updates from '@/components/Updates';
-import Band from '@/components/Band';
-import Paths from '@/components/Paths';
-import Sponsors from '@/components/Sponsors';
 
+/** A short front page: the film, the countdown, and a tile for each page. */
 export default function Page() {
   return (
     <>
       <Hero />
       <Clock />
-      <Series />
-      <Examine />
-      <Machine />
-      <Showcase />
-      <Stripe />
-      <Team lap="04" />
-      <Roster lap="05" />
+      <Tiles />
       <Updates />
-      <Paths />
-      <Band />
-      <Sponsors lap="07" />
     </>
   );
 }

@@ -25,10 +25,12 @@ Three things to set before you share the site (search `TODO` in `data/site.ts`):
 The hero and the deadlines section count down to `nextDeadline.dueISO`. When a milestone is submitted, point it at
 the next one and move `current: true` to that entry in `milestones` (mark the finished one `done: true`).
 
-The home page runs: film hero → countdown band → the series → "Strip it down" (3D) → the machine (blueprint
-drawings and spec sheet) → MotorLand photo → subteams → leadership → three ways in → sponsor band → sponsor wall.
+Each part of the site is its own page, so nobody has to scroll past everything else: the home page is the film,
+the countdown and one tile per page (`tiles` in `data/site.ts`); /bike/ has "Strip it down" (3D) and the blueprint
+drawings with the spec sheet; /competition/, /calendar/, /team/, /sponsor/, /join/ and /contact/ hold the rest.
+The header and footer links come from `sections`.
 The look is the team's own: night-race navy, burnt orange and cream, Barlow Condensed, and parallelogram buttons and
-diagonal stripes taken from the speed mark. Numbers on the sections (01–07) are the `lap` props in `app/page.tsx`.
+diagonal stripes taken from the speed mark.
 
 ## The bike on the home page (3D, film, drawings)
 

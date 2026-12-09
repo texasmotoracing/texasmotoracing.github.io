@@ -127,7 +127,7 @@ export default function Examine() {
       <section id="bike" className="examine" aria-labelledby="bike-title">
         <div className="examine-open">
           <div className="wrap">
-            <p className="eyebrow"><span className="lap">02</span>{examine.kicker}</p>
+            <p className="eyebrow">{examine.kicker}</p>
             <h2 id="bike-title">{examine.title}</h2>
             <p className="lede">The 2026–27 bike, straight out of our master CAD assembly. Keep scrolling and it comes apart one system at a time.</p>
           </div>

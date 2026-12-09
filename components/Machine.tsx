@@ -33,7 +33,7 @@ export default function Machine() {
   return (
     <section id="machine">
       <div className="wrap">
-        <p className="eyebrow"><span className="lap">03</span>The machine</p>
+        <p className="eyebrow">The drawings</p>
         <h2>MotoStudent eFuel · No. {site.bikeNumber}</h2>
         <p className="lede">
           We compete in the combustion category. The organiser leases each team a four-stroke competition

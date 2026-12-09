@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import { photos, asset } from '@/data/site';
 
-/** Full-bleed statement photo on the home page. Uses the first entry in `photos`; hidden when there are none. */
+/** Full-bleed statement photo on the Competition page. Uses the first entry in `photos`; hidden when there are none. */
 export default function Showcase() {
   const p = photos[0];
   if (!p) return null;
