@@ -26,7 +26,7 @@ export default function Competition() {
             <div key={ph.tag} className="contact-card">
               <p className="eyebrow">{ph.tag}</p>
               <ul className="ticks">{ph.items.map((i) => <li key={i}>{i}</li>)}</ul>
-              {'note' in ph && <p className="note">{ph.note}</p>}
+              {ph === phases.ms2 && <p className="note">{phases.ms2.note}</p>}
             </div>
           ))}
         </div>
