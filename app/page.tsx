@@ -1,30 +1,33 @@
 import Hero from '@/components/Hero';
+import Clock from '@/components/Clock';
+import Series from '@/components/Series';
 import Examine from '@/components/Examine';
-import Dimensions from '@/components/Dimensions';
-import Studio from '@/components/Studio';
-import About from '@/components/About';
-import Subteams from '@/components/Subteams';
-import Leadership from '@/components/Leadership';
-import Sponsors from '@/components/Sponsors';
+import Machine from '@/components/Machine';
+import Showcase from '@/components/Showcase';
+import Stripe from '@/components/Stripe';
+import Team from '@/components/Team';
+import Roster from '@/components/Roster';
 import Updates from '@/components/Updates';
-import Events from '@/components/Events';
-import Contact from '@/components/Contact';
+import Band from '@/components/Band';
+import Paths from '@/components/Paths';
+import Sponsors from '@/components/Sponsors';
 
-/** One long page in the same order as longhornbajaracing.com. */
 export default function Page() {
   return (
     <>
       <Hero />
+      <Clock />
+      <Series />
       <Examine />
-      <Dimensions />
-      <Studio />
-      <About />
-      <Subteams />
-      <Leadership />
-      <Sponsors />
+      <Machine />
+      <Showcase />
+      <Stripe />
+      <Team lap="04" />
+      <Roster lap="05" />
       <Updates />
-      <Events />
-      <Contact />
+      <Paths />
+      <Band />
+      <Sponsors lap="07" />
     </>
   );
 }

@@ -71,7 +71,7 @@ export const about = {
 };
 
 /**
- * "The bike, taken apart" — the scroll-driven 3D section, as on longhornbajaracing.com.
+ * "Strip it down" — the scroll-driven 3D section on the home page.
  * The model is public/models/tmr_bike.glb, exported from the master CAD (see lib/bikeStage.js).
  *
  * `cameras` holds one pose per screen: title, "taken apart", the five chapters, closing line.
@@ -80,10 +80,10 @@ export const about = {
  * Each chapter's callouts name parts by a fragment of their node name in the GLB.
  */
 export const examine = {
-  kicker: '2026–27 · No. 40',
-  title: 'The bike',
-  beat: 'Taken apart',
-  close: 'Designed and built by students',
+  kicker: 'The machine · No. 40',
+  title: 'Strip it down',
+  beat: 'Five systems. One frame. Scroll.',
+  close: 'Every part drawn, analysed and built by students',
   cameras: [
     { az: 52, el: 9, r: 4.7, tx: -0.72, ty: 0.58, shift: 0.16 },
     { az: 32, el: 18, r: 6.2, tx: -0.68, ty: 0.64, shift: 0.1 },
@@ -135,9 +135,9 @@ export const examine = {
  */
 export const dimensions = {
   caption: "Measured from the team's CAD model of the 2026–27 bike.",
-  side: { src: '/drawings/side.png', w: 2240, h: 1330, px: 1000, x0: -1.72, y1: 1.3,
+  side: { src: '/drawings/side-blueprint.png', w: 2240, h: 1330, px: 1000, x0: -1.72, y1: 1.3,
     frontAxle: -0.006, rearAxle: -1.35, front: 0.282, rear: -1.651, height: 1.251 },
-  front: { src: '/drawings/front.png', w: 1000, h: 1330, px: 1000, x0: -0.5, y1: 1.3, left: -0.351, right: 0.378 },
+  front: { src: '/drawings/front-blueprint.png', w: 1000, h: 1330, px: 1000, x0: -0.5, y1: 1.3, left: -0.351, right: 0.378 },
   specs: [
     { k: 'Wheelbase', mm: 1344 },
     { k: 'Overall length', mm: 1933 },
@@ -152,15 +152,32 @@ export const dimensions = {
   ] as { k: string; mm?: number; v?: string }[],
 };
 
-/** Home-page sections, in page order. They work from every page because they point at "/#…". */
+/** Pages in the header and footer, in order. */
 export const sections = [
-  ['/#about', 'About'],
-  ['/#subteams', 'Subteams'],
-  ['/#members', 'Team'],
-  ['/#sponsors', 'Sponsors'],
-  ['/#calendar', 'Calendar'],
-  ['/#contact', 'Join'],
+  ['/competition/', 'Competition'],
+  ['/calendar/', 'Calendar'],
+  ['/team/', 'Team'],
+  ['/sponsor/', 'Sponsor'],
+  ['/join/', 'Join'],
+  ['/contact/', 'Contact'],
 ] as const;
+
+/** The three cards at the bottom of the home page. */
+export const paths = [
+  { title: 'Meet the team', blurb: 'Six subteams, the people leading them, and the seats still open.', href: '/team/', cta: 'The team' },
+  { title: 'Sponsor the build', blurb: 'Partnership levels, the budget and the calendar, in a six-page packet.', href: '/sponsor/', cta: 'Sponsorship' },
+  { title: 'Join the founding class', blurb: 'No experience required. Every major welcome — the bike needs more than engineers.', href: '/join/', cta: 'How to join' },
+];
+
+/** The machine section's spec sheet, under the drawings. */
+export const specs = [
+  { k: 'Category', v: 'MotoStudent eFuel — internal combustion' },
+  { k: 'Engine', v: 'Supplied by the organiser under lease-for-use' },
+  { k: 'Bike number', v: '40 — the Forty Acres' },
+  { k: 'Chassis', v: 'Designed, welded and assembled by the team' },
+  { k: 'Circuit', v: 'MotorLand Aragón, Alcañiz, Spain' },
+  { k: 'Registered crew', v: 'Ten students, two faculty tutors' },
+];
 
 export const stats = [
   { value: '6', label: 'Subteams' },

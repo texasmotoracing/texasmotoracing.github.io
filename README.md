@@ -25,20 +25,20 @@ Three things to set before you share the site (search `TODO` in `data/site.ts`):
 The hero and the deadlines section count down to `nextDeadline.dueISO`. When a milestone is submitted, point it at
 the next one and move `current: true` to that entry in `milestones` (mark the finished one `done: true`).
 
-The home page follows the layout of longhornbajaracing.com: hero → the bike, taken apart → vehicle dimensions →
-join/sponsor calls → who we are → subteams → leadership → sponsors → deadlines → join/contact. The bike drawing
-(`components/BikeDrawing.tsx`) is drawn from hard points in the master CAD; move the points there when the geometry
-changes, and update `systems` and `dimensions` in `data/site.ts`.
+The home page runs: film hero → countdown band → the series → "Strip it down" (3D) → the machine (blueprint
+drawings and spec sheet) → MotorLand photo → subteams → leadership → three ways in → sponsor band → sponsor wall.
+The look is the team's own: night-race navy, burnt orange and cream, Barlow Condensed, and parallelogram buttons and
+diagonal stripes taken from the speed mark. Numbers on the sections (01–07) are the `lap` props in `app/page.tsx`.
 
 ## The bike on the home page (3D, film, drawings)
 
-The home page follows longhornbajaracing.com. Its bike assets all come from the master SolidWorks assembly:
+The bike assets on the home page all come from the master SolidWorks assembly:
 
 | File | What it is |
 |---|---|
-| `public/models/tmr_bike.glb` | Web 3D model for "The bike, taken apart" (`components/Examine.tsx`, `lib/bikeStage.js`) |
+| `public/models/tmr_bike.glb` | Web 3D model for "Strip it down" (`components/Examine.tsx`, `lib/bikeStage.js`) |
 | `public/film/hero*.mp4`, `hero-poster*.jpg` | 10 s looping hero film rendered from that model |
-| `public/drawings/side.png`, `front.png` | Line drawings for the dimensions section (1000 px per metre) |
+| `public/drawings/side.png`, `front.png` (and the `-blueprint` copies the site shows, made by `tools/blueprint.py`) | Line drawings for the machine section (1000 px per metre) |
 | `public/renders/` | Studio renders and the per-system renders on the subteam panel |
 
 To refresh them after a CAD change: export the master assembly to STL with one file per component (Options →

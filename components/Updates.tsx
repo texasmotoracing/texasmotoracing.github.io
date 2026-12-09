@@ -6,9 +6,10 @@ const fmt = new Intl.DateTimeFormat('en-US', { year: 'numeric', month: 'short', 
 export default function Updates() {
   if (updates.length === 0) return null;
   return (
-    <section id="updates" className="section">
-      <div className="shell">
-        <h2 className="section-title">Latest from the team</h2>
+    <section id="updates">
+      <div className="wrap">
+        <p className="eyebrow">From the shop</p>
+        <h2>Latest from the team</h2>
         <ol className="updates">
           {updates.slice(0, 4).map((u) => (
             <li key={u.date + u.title}>

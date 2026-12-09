@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import PageHead from '@/components/PageHead';
-import Subteams from '@/components/Subteams';
-import Leadership from '@/components/Leadership';
+import Team from '@/components/Team';
+import Roster from '@/components/Roster';
 import Identity from '@/components/Identity';
 
 export const metadata: Metadata = {
@@ -12,9 +12,9 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <PageHead kicker="The founding class" title="The team" />
-      <Subteams heading="Six subteams, one bike" />
-      <Leadership />
+      <PageHead kicker="2026–27 · Austin, Texas" title="The team" />
+      <Team full />
+      <Roster />
       <Identity />
     </>
   );
